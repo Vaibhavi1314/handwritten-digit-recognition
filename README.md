@@ -1,2 +1,43 @@
-# handwritten-digit-recognition
-Machine Learning project comparing Logistic Regression, KNN and SVM for handwritten digit classification.
+# Handwritten Digit Recognition using Machine Learning
+
+## Project Overview
+This project focuses on recognizing handwritten digits using Machine Learning classification algorithms. It explores and compares different models to identify which performs better on handwritten digit classification.
+
+## Algorithms Used
+- Logistic Regression
+- K-Nearest Neighbors (KNN)
+- Support Vector Machine (SVM)
+
+## Techniques Used
+- Data preprocessing
+- Feature scaling using StandardScaler
+- Principal Component Analysis (PCA)
+- t-SNE visualization
+- Confusion Matrix
+- Model evaluation using Accuracy and F1-score
+
+## Technologies Used
+- Python
+- Google Colab
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-learn
+
+## Project Workflow
+1. Load the handwritten digits dataset.
+2. Explore and preprocess the data.
+3. Split the dataset into training and testing sets.
+4. Apply feature scaling.
+5. Train Logistic Regression, KNN and SVM models.
+6. Evaluate and compare model performance.
+7. Visualize results using PCA, t-SNE and confusion matrices.
+
+## Project File
+`handwritten_digit_recognition.ipynb`
+
+## Learning Outcomes
+- Understanding supervised machine learning.
+- Implementing classification algorithms.
+- Comparing model performance.
+- Applying dimensionality reduction and visualization techniques.
